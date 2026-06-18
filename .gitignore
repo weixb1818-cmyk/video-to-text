@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Credentials & sensitive data
+cookies/
+.deepcode/settings.json
+
+# Transcription outputs & logs
+transcripts/*
+!transcripts/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Vosk models (download separately, do not commit)
+models/

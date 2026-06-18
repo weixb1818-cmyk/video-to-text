@@ -1,0 +1,10 @@
+# Python dependencies for the video_trans project.
+# Versions pinned to the currently installed, verified-working set.
+#
+# transcribe.py        -> faster-whisper
+# transcribe_vosk.py   -> imageio-ffmpeg, vosk
+# transcribe_url.py    -> faster-whisper, yt-dlp
+faster-whisper==1.2.1
+imageio-ffmpeg==0.6.0
+vosk==0.3.45
+yt-dlp==2026.6.9
